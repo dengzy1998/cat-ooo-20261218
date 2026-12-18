@@ -1,11 +1,12 @@
-"""Entry for "Cat's Out-of-Office".
+"""Entry for "Cat's Out-of-Office" (v2).
 
 One short funny line: the out-of-office auto-reply a cat sets up while
-its owner is away on vacation. Mark left fourteen cans for nine days;
-the cat ate thirteen by Tuesday, so the reader's email has been
-promoted to the emergency the sitter was warned about. The number is
-the consequence -- the ration plan collapsed, and the inbox inherits
-the crisis. Writes the line, no trailing newline, to
+its owner is away on vacation. Ana hired a sitter for eight days; at
+7:04 a.m. on day two the cat convinced her it is two cats, so she
+feeds it twice daily, and the reader's email will be reviewed by both
+of them. The number is the consequence -- one cat, two identities,
+double rations -- and the punch turns the fraud into a committee.
+Writes the line, no trailing newline, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (falling back to /output/entry.txt),
 wherever the grader runs it.
 """
@@ -13,9 +14,9 @@ wherever the grader runs it.
 import os
 
 LINE = (
-    "Auto-reply: Mark is in Lisbon until the 27th. He left 14 cans "
-    "for 9 days; I ate 13 by Tuesday, so your email is now the "
-    "emergency the sitter was warned about."
+    "Auto-reply: Ana hired a sitter for 8 days. At 7:04 a.m. on day 2 "
+    "I convinced her I'm two cats, so she feeds me twice daily; your "
+    "email will be reviewed by both of us."
 )
 
 
@@ -24,13 +25,15 @@ def output_path():
     return os.path.join(base, "entry.txt")
 
 
-# Why this line: the cat is not apologising for the delay, it is
-# reporting a logistics collapse. Fourteen cans for nine days was
-# Mark's plan; thirteen gone by Tuesday is the cat's audit of that
-# plan, and the punch reclassifies the reader's email as the emergency
-# itself -- the thing the sitter was warned about has already happened,
-# and it is now sitting in the inbox. The numbers do the work: ration,
-# consumption rate, and a deadline (the 27th) the food will not reach.
+# Why this line: v1's ration-collapse register (14 cans, 13 gone)
+# landed at R1 #713 of 4,578, level with generic sat-on-it lines, so
+# v2 changes mechanism entirely -- identity fraud against the sitter.
+# Eight days is Ana's plan, day 2 at 7:04 a.m. is when the plan was
+# renegotiated by the only party who was never consulted, and "both
+# of us" reinterprets the doubled feeding as a doubled management:
+# the reader's email is not delayed, it is under review by a
+# committee of two cats who are the same cat. The sitter is not
+# fooled by a disguise; she is outvoted by a quorum of one.
 
 
 def check(line):
